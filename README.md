@@ -1,5 +1,7 @@
 # Efeitos de Midgard · Community
 
+[Historical builds · Histórico de versões](HISTORY.md)
+
 Visual effects and roleplay animations for Fabric.
 
 Efeitos visuais e animações para personagens de Midgard.
